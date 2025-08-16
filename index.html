@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Transaction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="atm-container">
+        <h1>ATM Machine</h1>
+        <p id="welcome-text">Welcome! Choose a transaction</p>
+
+        <div class="balance-box">
+            <strong>Balance:</strong> ₹<span id="balance">500</span>
+        </div>
+
+        <div class="btn-group">
+            <button onclick="checkBalance()">Check Balance</button>
+            <button onclick="depositMoney()">Deposit</button>
+            <button onclick="withdrawMoney()">Withdraw</button>
+            <button onclick="exitATM()">Exit</button>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
